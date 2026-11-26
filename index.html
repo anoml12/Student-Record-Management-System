@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Student<span>Hub.</span></h2>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#students">Student Records</a>
+            <a href="#add-student">Add Student</a>
+        </nav>
+
+        <p class="sidebar-footer">Student Management</p>
+    </div>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to Student Record Management System</p>
+            </div>
+            <div class="admin">Administrator</div>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Students</p>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Students</p>
+                <h2 id="activeStudents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Courses</p>
+                <h2 id="totalCourses">0</h2>
+            </div>
+
+        </section>
+
+        <section class="form-section" id="add-student">
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+
+                <input type="hidden" id="editIndex">
+
+                <div class="form-grid">
+                    <input type="text" id="name"
+                        placeholder="Student Name" required>
+
+                    <input type="text" id="roll"
+                        placeholder="Roll Number" required>
+
+                    <input type="email" id="email"
+                        placeholder="Email Address" required>
+
+                    <input type="text" id="course"
+                        placeholder="Course Name" required>
+
+                    <select id="status">
+                        <option value="Active">Active</option>
+                        <option value="Inactive">Inactive</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Add Student
+                </button>
+
+            </form>
+        </section>
+
+        <section class="table-section" id="students">
+
+            <h2>Student Records</h2>
+
+            <input type="text" id="search"
+                placeholder="Search students...">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Roll No.</th>
+                            <th>Email</th>
+                            <th>Course</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            Student Record Management System © 2026
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
